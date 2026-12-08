@@ -1,0 +1,24 @@
+{
+  "name": "@nubgames/embed-widgets",
+  "version": "1.0.0",
+  "description": "Zero-login, zero-ad free HTML5 classroom and streamer embed widgets (Spin the Wheel, Classroom Timer, Dice Roller, Noise Meter, Bingo, Typing Test) powered by Nub Games.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "homepage": "https://nub.games/tools/embed",
+  "keywords": [
+    "classroom",
+    "widgets",
+    "spin-the-wheel",
+    "dice-roller",
+    "noise-meter",
+    "classroom-timer",
+    "bingo",
+    "typing-test",
+    "notion-embed",
+    "obs-widget",
+    "iframe",
+    "edtech"
+  ],
+  "license": "MIT"
+}
